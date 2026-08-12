@@ -1,0 +1,49 @@
+# ===== Modly Shield Pro - dados locais que nunca devem subir =====
+Modly_Shield_Backup/
+*.log
+error.log
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+.venv/
+venv/
+env/
+ENV/
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ===== PyInstaller =====
+build/
+dist/
+*.spec.bak
+*.manifest
+
+# ===== Windows =====
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+
+# ===== Editores / IDEs =====
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ===== Sistema / diversos =====
+*.tmp
+*.bak
+*.old
